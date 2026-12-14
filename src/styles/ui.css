@@ -1,0 +1,12 @@
+.titlebar {
+  background: var(--title); color: #173e67; text-shadow: 0 1px 0 #f4fbff;
+  border-block-end: 1px solid #87aecb; box-shadow: inset 0 1px 0 #fff;
+  padding: 7px 12px; min-height: 46px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+.brand-link { display: inline-flex; color: inherit; text-decoration: none; }
+.brand { display: inline-flex; gap: 9px; align-items: center; font-weight: 730; line-height: 1.2; }
+.brand-icon {
+  display: grid; place-items: center; width: 33px; height: 33px; flex: 0 0 auto;
+  color: #fff; border-radius: 7px; border: 1px solid #2c689c; background: linear-gradient(145deg, #74b4e9, #286cae 63%, #174d82);
+  box-shadow: inset 0 1px 0 #fff9, 0 1px 3px #214f754d;
+}

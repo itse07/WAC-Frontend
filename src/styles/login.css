@@ -1,0 +1,40 @@
+.login-desktop {
+  isolation: isolate; min-height: 100dvh; position: relative; overflow: hidden; display: grid; place-items: center;
+  padding: 75px 18px 42px; background:
+    radial-gradient(ellipse at 24% 22%, #d9f3ff 0%, transparent 38%),
+    radial-gradient(ellipse at 83% 14%, #2a80c5 0%, transparent 46%),
+    linear-gradient(128deg, #9bcdee, #4f9bdb 51%, #185c9e 84%, #103d74);
+}
+.desktop-light { position: absolute; inset: 0; overflow: hidden; z-index: -1; pointer-events: none; }
+.desktop-light::before, .desktop-light::after {
+  content: ""; position: absolute; display: block; border-radius: 50%; transform: rotate(-23deg);
+  width: 120vw; height: min(49vh, 490px); inset-inline-start: -14vw; inset-block-end: 1vh;
+  border-block-start: 1px solid #d5f7ff77; box-shadow: 0 -19px 45px #d3f1ff45, inset 0 17px 48px #d5f4ff59;
+  background: linear-gradient(to bottom, #bfeaff20, transparent 45%);
+}
+.desktop-light::after { transform: rotate(-19deg); inset-block-end: -16vh; border-color: #fff7; opacity: .74; }
+.login-language { position: absolute; inset-block-start: 23px; inset-inline-end: clamp(14px, 4vw, 55px); }
+.login-window {
+  width: min(100%, 480px); border: 1px solid #568db8; border-radius: 11px; padding: 5px;
+  background: linear-gradient(#d1edffca, #6dafe3ba); box-shadow: inset 0 1px 0 #fff, 0 25px 75px #0e315b60, 0 0 0 1px #fff6;
+}
+.login-window .titlebar { border: 1px solid #87aecb; border-radius: 6px 6px 0 0; }
+.login-inner {
+  background: linear-gradient(180deg, #f8fcff, #fff 40%); border: 1px solid #a4c1db; border-block-start: 0;
+  padding: clamp(22px, 4vw, 34px); display: grid; gap: 10px;
+}
+.login-inner h1 { font-weight: 650; letter-spacing: -.04em; font-size: clamp(1.85rem, 5vw, 2.38rem); }
+.login-inner p { color: var(--muted); }
+.login-sign {
+  width: 56px; height: 56px; border-radius: 12px; color: #16588d; display: grid; place-items: center;
+  border: 1px solid #a3c8e7; background: radial-gradient(ellipse at top, #fff, #d5ebfc 58%, #b8d8f3);
+  box-shadow: inset 0 1px 0 white; margin-block-end: 4px;
+}
+.login-form { margin-block-start: 8px; }
+.login-form > .button { min-height: 43px; }
+.password-field { display: flex; gap: 6px; }
+.password-field input { flex: 1; }
+.login-footer {
+  display: flex; align-items: center; gap: 8px; border: 1px solid #a4c1db; border-block-start: 0;
+  padding: 12px 14px; border-radius: 0 0 6px 6px; color: #355a78; background: #edf7ff; font-size: .84rem;
+}

@@ -1,0 +1,26 @@
+@media (max-width: 1050px) {
+  .frame { grid-template-columns: 193px minmax(0, 1fr); }
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 770px) {
+  .frame { display: block; }
+  .desktop { padding: 6px; }
+  .sidebar { position: fixed; top: 0; bottom: 0; inset-inline-start: 0; width: min(275px, 85vw); z-index: 4; display: none; overflow: auto; }
+  .menu-open .sidebar { display: block; }
+  .menu-open .menu-scrim { display: block; position: fixed; z-index: 3; inset: 0; border: 0; background: #183b5d84; }
+  .menu-button { display: inline-flex; min-height: 28px; }
+  .split, .dashboard-split { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .app-titlebar { flex-wrap: wrap; }
+  .session-tools { margin-inline-start: auto; }
+  .hero-emblem { display: none; }
+  .hero { flex-wrap: wrap; }
+  .form-grid { grid-template-columns: 1fr; }
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tile { padding: 8px; gap: 7px; }
+  .tile-icon { width: 31px; height: 31px; }
+  .page-header { align-items: start; }
+  .dialog-body { padding: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }

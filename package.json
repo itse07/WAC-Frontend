@@ -1,0 +1,17 @@
+{
+  "name": "wac-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": { "dev": "vite --port 5173 --strictPort", "build": "vite build", "preview": "vite preview --port 5173 --strictPort" },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2",
+    "lucide-react": "^0.577",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-redux": "^9",
+    "react-router-dom": "^7"
+  },
+  "devDependencies": { "@vitejs/plugin-react": "^6", "vite": "^8" }
+}
